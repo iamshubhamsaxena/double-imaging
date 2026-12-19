@@ -2,7 +2,7 @@
 
 Code and data for the paper:
 
-> S. Saxena and J. F. C. Mota, "Inverse reconstruction of double imaging Schlieren," *Optics Express* (under review).
+> S. Saxena and J. F. C. Mota, "Inverse reconstruction of double imaging Schlieren," arXiv:2610.33214 (2026). https://arxiv.org/abs/2610.33214
 
 In a single-mirror Schlieren system, the camera records the object together with a weaker, shifted copy of it (a ghost image). This code removes the ghost by solving a TV-regularised inverse problem with ADMM. The same script runs on synthetic and experimental images.
 
@@ -59,6 +59,19 @@ The solver settings are the same in both cases: ADMM tolerances ε_abs = 10⁻�
 
 - `synthetic/data/`: test images used for the synthetic experiments.
 - `experimental/data/`: the experimental Schlieren images.
+
+## Citation
+
+If you use this code or data, please cite:
+
+```bibtex
+@article{saxena2026inverse,
+  title={Inverse Reconstruction of Double Imaging Schlieren},
+  author={Saxena, Shubham and Mota, Jo{\~a}o FC},
+  journal={arXiv preprint arXiv:2610.33214},
+  year={2026}
+}
+```
 
 ## Contact
 
